@@ -103,7 +103,7 @@ jobs:
       options: --device=/dev/dri:/dev/dri
       cmd: |
         cd ./build/install/bin
-        python3 $GITHUB_WORKSPACE/.github/scripts/run-examples-tests.py $STORAGE_PATH/tools/img-diff/dist_linux/img_diff
+        python3 $GITHUB_WORKSPACE/.github/scripts/run-examples-tests.py $CI_TOOLS_IMG_DIFF/dist_linux/img_diff
 
   test-cpu:
     secrets: inherit
@@ -152,7 +152,7 @@ jobs:
       options: --device=/dev/dri:/dev/dri
       cmd: |
         cd ./build/install/bin
-        python3 $GITHUB_WORKSPACE/.github/scripts/run-examples-tests.py $STORAGE_PATH/tools/img-diff/dist_linux/img_diff
+        python3 $GITHUB_WORKSPACE/.github/scripts/run-examples-tests.py $CI_TOOLS_IMG_DIFF/dist_linux/img_diff
 
   test-examples-big-volume-pvc:
     secrets: inherit
